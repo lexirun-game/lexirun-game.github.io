@@ -4,3 +4,6 @@ Copyright (c) 2026 the author of LEXIRUN. All rights reserved.
 This game, its code, levels, word lists, pictures, music and text are not licensed for copying, redistribution,
 modification, re-hosting or any other use beyond playing it at https://lexirun-game.github.io/ or on the author's
 own pages. No permission is granted by publishing it.
+
+Third-party components (the Phaser engine, the Inter typeface, the SCOWL word list, WordNet meanings and the CMU
+Pronouncing Dictionary) are used under their own licences: see NOTICES.txt (in the game: Options, Credits).
